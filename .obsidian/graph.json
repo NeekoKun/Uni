@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "tag:#AM2",
+  "search": "tag:#ReL",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -39,6 +39,6 @@
   "repelStrength": 20,
   "linkStrength": 0.871341898643826,
   "linkDistance": 500,
-  "scale": 0.12415526107542513,
+  "scale": 0.14987674491206565,
   "close": true
 }

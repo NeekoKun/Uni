@@ -2,5 +2,9 @@
   "enabledCssSnippets": [
     "LaTeX",
     "Template"
-  ]
+  ],
+  "showRibbon": true,
+  "theme": "obsidian",
+  "interfaceFontFamily": "FOT-Rodin Pro",
+  "textFontFamily": "FOT-Rodin Pro"
 }
